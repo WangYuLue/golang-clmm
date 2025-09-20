@@ -12,6 +12,8 @@
 go run cmd/main/main.go
 ```
 
+！！！ 官网默认的 RPC 接口可能较慢，建议改成付费的 solana 节点，不然可能会超时 ！！！
+
 输出结果：
 
 ```txt
