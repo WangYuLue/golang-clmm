@@ -1,0 +1,16 @@
+# dependencies
+output
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# AI
+.cursor/mcp.json
+.claude
+
+# IDE - VSCode
+.vscode
+
+
+
